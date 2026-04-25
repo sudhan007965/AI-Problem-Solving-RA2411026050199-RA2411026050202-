@@ -1,0 +1,6 @@
+{
+  "name": "AI Problem Solving Lab",
+  "description": "An interactive AI toolkit featuring a Sudoku CSP Solver and a Tourist Travel Route Planner using TSP algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
